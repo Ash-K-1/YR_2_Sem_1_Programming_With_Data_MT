@@ -1,0 +1,149 @@
+{
+  "intents": [
+    {
+      "tag": "greetings",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "hii",
+        "how are you"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hii there! How can I help you?"
+      ]
+    },
+    {
+      "tag": "return_item",
+      "patterns": [
+        "return",
+        "online return",
+        "initiate return",
+        "return item",
+        "item return"
+      ],
+      "responses": [
+        "Head down to your nearest store to initiate a online return",
+        "Online return can be initiated at stores near you. Head down now!"
+      ]
+    },
+    {
+      "tag": "stores",
+      "patterns": [
+        "store locations",
+        "nearest store",
+        "where are your stores located",
+        "locate store",
+        "stores"
+      ],
+      "responses": [
+        "Ash Store Locations: Suntec, Orchard, Bugis+, VivoCity",
+        "Locations for Ash Stores: Orchard, Suntec, Bugis+, VivoCity"
+      ]
+    },
+    {
+      "tag": "order",
+      "patterns": [
+        "delivery",
+        "shipping",
+        "online order",
+        "online delivery",
+        "delivery time",
+        "how long does delivery take",
+        "order"
+      ],
+      "responses": [
+        "What would you like to know about your order?\n         - Type 'track'    : To Track Order\n         - Type 'duration' : To Know Rough Duration Of An Online Order\n         - Type 'return'   : To Know Where To Return Item"
+      ]
+    },
+    {
+      "tag": "exchange",
+      "patterns": [
+        "exchange",
+        "store exchange",
+        "exchange item",
+        "how can i exchange item",
+        "exchange policy"
+      ],
+      "responses": [
+        "Items bought in-store can be exchanged to another item in store within 2 weeks. Items should be brand new with tag. Thanks for understanding",
+        "Exchange only possible for item bought from physical store. Don't worry if your's is an online order(Type: return)"
+      ]
+    },
+    {
+      "tag": "support",
+      "patterns": [
+        "support",
+        "assist",
+        "issue",
+        "problem",
+        "connect me to an agent",
+        "i need assistance",
+        "agent"
+      ],
+      "responses": [
+        "Connecting you to an agent..."
+      ]
+    },
+    {
+      "tag": "help_pattern",
+      "patterns": [
+        "help",
+        "commands",
+        "options",
+        "what can i ask",
+        "list of commands"
+      ],
+      "responses": [
+        "Here's the list of things that you can ask me:\n         -return\n         -stores\n         -order\n         -exchange\n         -agent"
+      ]
+    },
+    {
+      "tag": "farewell",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "see ya",
+        "thanks for you assistance",
+        "appreciate it",
+        "bye"
+      ],
+      "responses": [
+        "You're welcome",
+        "Have a nice day",
+        "Have a great day"
+      ]
+    },
+    {
+      "tag": "name_pattern",
+      "patterns": [
+        "^my name is\\s+([A-Z][a-z]+)$"
+      ],
+      "responses": [
+        "Nice to meet you, {name}!",
+        "Pleasure to meet you, {name}!",
+        "Hello, {name}! How can I help you today?"
+      ]
+    },
+    {
+      "tag": "color_pattern",
+      "patterns": [
+        "(?:my favorite color is|I like)\\s+([a-z]+)"
+      ],
+      "responses": [
+        "That's a nice color! I'll keep that in mind.",
+        "Ah, {color}! We have some great {color} products in store right now."
+      ]
+    },
+    {
+      "tag": "default",
+      "patterns": [
+        ""
+      ],
+      "responses": [
+        "I'm sorry, I didn't understand that."
+      ]
+    }
+  ]
+}

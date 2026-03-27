@@ -1,0 +1,32 @@
+{
+  "order": {
+    "options": {
+      "track": "Track Order",
+      "duration": "Rough Duration",
+      "return": "Return Item"
+    },
+    "info": {
+      "ARDSG00000001": "warehouse",
+      "ARDSG00000002": "in_transit_to_warehouse",
+      "ARDSG00000003": "shipping_to_warehouse"
+    }
+  },
+  "store": {
+    "suntec": {
+      "address": "3 Temasek Boulevard, #02-24 Suntec City, Singapore 038983",
+      "opening": "10 AM – 10 PM daily"
+    },
+    "orchard": {
+      "address": "2 Orchard Turn, #04-14 ION, Singapore 238801",
+      "opening": "10 AM – 10 PM daily"
+    },
+    "bugis+": {
+      "address": "200 Victoria Street, #03-10 Bugis+, Singapore 188021",
+      "opening": "10 AM – 10 PM daily"
+    },
+    "vivocity": {
+      "address": "1 HarbourFront Walk, #01-08 VivoCity, Singapore 098585",
+      "opening": "10 AM – 10 PM daily"
+    }
+  }
+}
